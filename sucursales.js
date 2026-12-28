@@ -1,0 +1,21 @@
+// Selección de sucursales de Vimenpaq. Fuente: couriers.do, diciembre de 2026. Confirmar con Vimenpaq antes de vender.
+const SUC={
+'Distrito Nacional':[['Oficina Principal, La Julia','Av. Enrique Jiménez Moya 5, esq. Bolívar'],['Vimenca Lincoln','Av. Abraham Lincoln 306, La Julia'],['Ensanche Naco','C/ Max Henríquez Ureña 25, Plaza Farach'],['Plaza Sambil','Av. John F. Kennedy, esq. Máximo Gómez'],['Sirena Winston Churchill','Av. Winston Churchill, esq. Gustavo M. Ricart'],['Nacional Núñez de Cáceres','Av. Núñez de Cáceres, El Millón'],['Nacional Arroyo Hondo','Av. Camino Chiquito, esq. Reyes Católicos'],['Jumbo Luperón','Av. Luperón, esq. Gustavo M. Ricart']],
+'Santo Domingo':[['Plaza Megacentro','Av. San Vicente de Paúl, esq. Carretera Mella'],['Sirena Venezuela','Av. Venezuela 100, Santo Domingo Este'],['San Isidro, Plaza Casa Blanca','Autopista de San Isidro, local 107'],['La Sirena Villa Mella','Av. Hermanas Mirabal, esq. Charles de Gaulle'],['Plaza Jean Luis, Herrera','Av. 27 de Febrero 1300, Santo Domingo Oeste'],['Sirena Autopista Duarte','Autopista Duarte, km 13 ½'],['Boca Chica, Andrés','C/ 27 de Febrero 5']],
+'Santiago':[['Oficina Principal','C/ Independencia 30, casi esq. Juan Pablo Duarte'],['Las Colinas Mall','Av. 27 de Febrero, esq. Imbert'],['Nacional Estrella Sadhalá','Av. Estrella Sadhalá, esq. 27 de Febrero'],['Plaza Paseo, Villa Olga','Av. Juan Pablo Duarte'],['La Sirena El Embrujo','Autopista Duarte, esq. Rafael Vidal'],['Gurabo, Plaza Paseo del Norte','Carretera Turística Luperón, km 7 ½'],['Licey al Medio','Carretera Duarte, km 7 ½'],['Tamboril','C/ Real 173']],
+'Puerto Plata':[['Cedaky Mall','Av. Manolo Tavárez Justo 23'],['Supermercado José Luis','C/ 27 de Febrero, esq. Beller'],['Sosúa, Plaza Villa Ana María','Carretera Sosúa a Cabarete, km 1 ½'],['Cabarete, Intercapital Plaza','Carretera Duarte 50']],
+'La Altagracia':[['Punta Cana Village','Carretera Aeropuerto, Plaza Bolera'],['Downtown Mall Punta Cana','Av. Barceló, km 8'],['Bávaro, Friusa','Av. Guayacanes, esq. Estados Unidos'],['Higüey, La Sirena','C/ José Audilio Santana, esq. Hermanos Goico']],
+'La Vega':[['La Sirena La Vega','Av. Gregorio Rivas 163, Villa Lora'],['Jarabacoa','C/ Independencia 43'],['Constanza','C/ Miguel Andrés Abreu, esq. Salomé Ureña']],
+'Duarte':[['Jumbo San Francisco de Macorís','Av. Antonio Guzmán Fernández'],['Sirena San Francisco de Macorís','Carretera SFM a Nagua, km 2 ½']],
+'San Pedro de Macorís':[['San Pedro de Macorís','C/ Alejo Martínez 13'],['Juan Dolio','Plaza Oasis']],
+'La Romana':[['Supermercado Jumbo','Av. Libertad, esq. Doctor Gonzalvo'],['Plaza Lama','C/ Francisco Richiez, esq. Fray Juan de Utrera']],
+'San Cristóbal':[['San Cristóbal','C/ General Leger 56, esq. Padre Borbón'],['Haina','C/ Sánchez 5']],
+'Peravia':[['Baní','C/ Presidente Billini, frente al parque central']],
+'Monseñor Nouel':[['Bonao','C/ Padre Meriño 10, esq. Sánchez']],
+'Espaillat':[['Moca','C/ Imbert 118A']],
+'Samaná':[['Samaná','Av. Malecón, Plaza Pueblo Príncipe'],['Las Terrenas','C/ Duarte 164']],
+'María Trinidad Sánchez':[['Nagua, La Sirena','Av. María Trinidad Sánchez']],
+'Valverde':[['Mao','C/ Beller 85, esq. Sánchez']],
+'Barahona':[['Barahona','C/ María Montez 19']],
+'Azua':[['Hipermercado Olé','Carretera Francisco del Rosario Sánchez 51']],
+'San Juan':[['San Juan de la Maguana','Av. Independencia 45']]};
